@@ -10,6 +10,16 @@ Created by **[DigiPandai](https://digipandai.com)**.
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/os_vault.png" width="270" alt="OS Vault Screen" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/wireless_debug.png" width="270" alt="Wireless Debugging Screen" />
+</p>
+
+---
+
 ## Key Features
 
 - **Built-in Wireless Debugging (1 APK, Zero External Dependencies)**
