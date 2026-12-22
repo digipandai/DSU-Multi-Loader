@@ -50,7 +50,7 @@
     <string name="btn_autoconnect">Auto-Connect (Already Paired)</string>
     <string name="btn_close">Close</string>
 
-    <string name="credit_version">Version 2.1.0 • Global Release</string>
+    <string name="credit_version">Version 2.1.1 • Global Release</string>
     <string name="dialog_delete_title">Uninstall DSU &amp; Wipe Data?</string>
     <string name="dialog_delete_desc">This will permanently uninstall %1$s and erase all data stored inside its DSU partition. PIN / Fingerprint verification is required to protect your data.</string>
     <string name="dialog_delete_confirm">Verify PIN &amp; Uninstall</string>

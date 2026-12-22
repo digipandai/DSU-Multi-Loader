@@ -50,7 +50,7 @@
     <string name="btn_autoconnect">Auto-Connect (Sudah Pernah Pair)</string>
     <string name="btn_close">Tutup</string>
 
-    <string name="credit_version">Versi 2.1.0 • Rilis Global</string>
+    <string name="credit_version">Versi 2.1.1 • Rilis Global</string>
     <string name="dialog_delete_title">Uninstall DSU &amp; Hapus Semua Data?</string>
     <string name="dialog_delete_desc">Tindakan ini akan meng-uninstall %1$s dan menghapus permanen seluruh data di dalam partisi DSU-nya. Konfirmasi PIN / Sidik Jari diperlukan untuk melindungi data penting Anda.</string>
     <string name="dialog_delete_confirm">Verifikasi PIN &amp; Hapus</string>

@@ -283,7 +283,7 @@ fun DsuMultiLoaderApp() {
                     border = BorderStroke(1.dp, CardBorder)
                 ) {
                     Text(
-                        "v2.1",
+                        "v2.1.1",
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
                         fontSize = 11.sp,
                         fontFamily = FontFamily.Monospace,
@@ -766,7 +766,7 @@ fun DsuMultiLoaderApp() {
                         scope.launch {
                             Toast.makeText(context, "Booting ${targetSlot.name}…", Toast.LENGTH_SHORT).show()
                             val r = withContext(Dispatchers.IO) {
-                                DsuEngine.runPrivileged(context, "gsi_tool enable && svc power reboot", privMode)
+                                DsuEngine.runPrivileged(context, "gsi_tool enable -s && svc power reboot", privMode)
                             }
                             lastLog = "Boot ${targetSlot.name}: ${r.output}"
                         }
