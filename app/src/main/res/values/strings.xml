@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DSU Multi Loader</string>
+    <string name="tab_vault">OS Vault</string>
+    <string name="tab_config">Configure</string>
+    <string name="tab_status">Wireless</string>
+    <string name="tab_credit">Credit</string>
+
+    <string name="host_os_safe">Host OS (Safe)</string>
+    <string name="auto_fallback_on">Auto-Fallback ON</string>
+    <string name="scan_download">Scan /Download</string>
+    <string name="load_zip_img">Load ZIP / IMG</string>
+    <string name="os_slots_header">OS SLOTS (%1$d)</string>
+    <string name="empty_vault_title">No OS Loaded Yet</string>
+    <string name="empty_vault_desc">Tap \'Scan /Download\' or \'+ Load ZIP / IMG\' above to add your OS system image (.zip / .img).</string>
+
+    <string name="connect_wireless_title">Connect Built-in Wireless ADB (1 APK)</string>
+    <string name="connect_wireless_desc">No Shizuku app, no Root, no PC required! Tap to pair once.</string>
+    <string name="selected_os">Selected OS</string>
+    <string name="partitions_used">Partitions Used</string>
+    <string name="partitions_count">%1$d Partitions</string>
+    <string name="part_desc_1">system_gsi only (no separate userdata)</string>
+    <string name="part_desc_2">system_gsi (EROFS/EXT4) + userdata_gsi (persistent)</string>
+    <string name="part_desc_3">system_gsi + product_gsi + userdata_gsi</string>
+    <string name="userdata_size">Userdata Partition Size</string>
+    <string name="sticky_mode">Sticky Mode</string>
+    <string name="sticky_mode_desc">Stay in DSU across reboots</string>
+    <string name="btn_start_dsu">INSTALL OS TO DSU</string>
+    <string name="btn_connect_and_start">CONNECT WIRELESS ADB &amp; INSTALL</string>
+    <string name="btn_processing">Preparing %1$d%%…</string>
+    <string name="btn_installing_dsu">INSTALLING IN BACKGROUND…</string>
+    <string name="btn_reboot_dsu_now">REBOOT TO DSU OS NOW</string>
+    <string name="status_installing_title">Installing OS to DSU Partition…</string>
+    <string name="status_installing_desc">Enter your PIN if prompted, then pull down the notification shade to watch live progress. Do not tap Install again.</string>
+    <string name="status_dsu_ready_title">DSU OS Ready to Boot!</string>
+    <string name="status_dsu_ready_desc">Installation completed. Tap the green button below (or Restart in the notification) to boot into your DSU OS.</string>
+    <string name="btn_copy_adb">Copy Full ADB Command</string>
+    <string name="select_os_first">Select or load an OS ZIP file first in the OS Vault tab.</string>
+
+    <string name="active_dsu_status">Active DSU Slot Status</string>
+    <string name="active_privilege">Active privilege: %1$s</string>
+    <string name="btn_pair_wireless">PAIR / CONNECT BUILT-IN WIRELESS ADB</string>
+    <string name="btn_or_shizuku">Or Authorize Shizuku</string>
+    <string name="btn_enter_dsu">ENTER DSU OS (ENABLE &amp; REBOOT)</string>
+    <string name="btn_wipe_dsu">WIPE / REMOVE ACTIVE DSU SLOT</string>
+
+    <string name="dialog_wireless_title">Built-in Wireless Debugging</string>
+    <string name="dialog_wireless_desc">Easiest method (like Shizuku): tap below → open Wireless Debugging → Pair with pairing code → reply with the 6-digit code in the NOTIFICATION without closing the screen!</string>
+    <string name="btn_pair_notif">Pair via Notification (Auto)</string>
+    <string name="btn_autoconnect">Auto-Connect (Already Paired)</string>
+    <string name="btn_close">Close</string>
+
+    <string name="credit_version">Version 2.1.0 • Global Release</string>
+    <string name="dialog_delete_title">Uninstall DSU &amp; Wipe Data?</string>
+    <string name="dialog_delete_desc">This will permanently uninstall %1$s and erase all data stored inside its DSU partition. PIN / Fingerprint verification is required to protect your data.</string>
+    <string name="dialog_delete_confirm">Verify PIN &amp; Uninstall</string>
+    <string name="auth_delete_title">Confirm Identity</string>
+    <string name="auth_delete_desc">Verify PIN or Fingerprint to uninstall %1$s and wipe DSU data.</string>
+    <string name="badge_installed">Ready</string>
+    <string name="dialog_reboot_title">Reboot to DSU OS?</string>
+    <string name="dialog_reboot_desc">Your device will restart into %1$s. Make sure any important apps or chats are saved first. (You can return to Host OS anytime by rebooting again.)</string>
+    <string name="btn_reboot_confirm">Reboot Now</string>
+    <string name="btn_slot_start">Start</string>
+    <string name="wireless_screen_title">Wireless Debugging</string>
+    <string name="wireless_connected_desc">Connected and ready to install, start, or uninstall DSU OS.</string>
+    <string name="wireless_disconnected_desc">Not connected yet. Tap below to pair once via Notification (no PC, no Root, no Shizuku needed).</string>
+    <string name="wireless_manual_title">Manual Pairing / Connect (Optional)</string>
+    <string name="btn_pair_now">Pair Now</string>
+    <string name="btn_connect_port">Connect Port</string>
+    <string name="credit_made_by">Created by</string>
+    <string name="credit_desc">Multi-OS Dynamic System Updates Loader for Android GSI, Native Linux ARM64, and Custom OS with Auto-Fallback protection.</string>
+    <string name="btn_visit_web">Visit digipandai.com</string>
+    <string name="credit_oss_title">Open-Source Technologies</string>
+
+    <string name="notif_searching_title">Searching for Pairing Service…</string>
+    <string name="notif_searching_text">Open Wireless Debugging → Pair with pairing code (keep screen open)</string>
+    <string name="notif_port_found_title">Pairing Port Detected (%1$d)!</string>
+    <string name="notif_port_found_text">Tap \'Enter Pairing Code\' below without leaving Developer Options.</string>
+    <string name="notif_enter_code">Enter Pairing Code</string>
+    <string name="notif_code_hint">Enter 6-digit pairing code</string>
+    <string name="notif_cancel">Cancel</string>
+</resources>

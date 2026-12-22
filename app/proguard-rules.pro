@@ -1,0 +1,11 @@
+# Keep libadb-android, Conscrypt, sun-security, and Shizuku reflection/JNI
+-keep class io.github.muntashirakon.adb.** { *; }
+-keep class org.conscrypt.** { *; }
+-keep class android.sun.** { *; }
+-keep class rikka.shizuku.** { *; }
+-dontwarn org.conscrypt.**
+-dontwarn android.sun.**
+-dontwarn io.github.muntashirakon.adb.**
+-dontwarn rikka.shizuku.**
+-dontwarn javax.naming.**
+-dontwarn org.bouncycastle.**

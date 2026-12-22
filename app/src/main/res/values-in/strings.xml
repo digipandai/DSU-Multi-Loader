@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DSU Multi Loader</string>
+    <string name="tab_vault">OS Vault</string>
+    <string name="tab_config">Konfigurasi</string>
+    <string name="tab_status">Wireless</string>
+    <string name="tab_credit">Credit</string>
+
+    <string name="host_os_safe">Host OS (Aman)</string>
+    <string name="auto_fallback_on">Auto-Fallback ON</string>
+    <string name="scan_download">Scan /Download</string>
+    <string name="load_zip_img">Muat ZIP / IMG</string>
+    <string name="os_slots_header">DAFTAR SLOT OS (%1$d)</string>
+    <string name="empty_vault_title">Belum Ada OS Dimuat</string>
+    <string name="empty_vault_desc">Ketuk \'Scan /Download\' atau \'+ Muat ZIP / IMG\' di atas untuk menambahkan file system OS (.zip / .img) Anda.</string>
+
+    <string name="connect_wireless_title">Hubungkan Wireless ADB Built-in (1 APK)</string>
+    <string name="connect_wireless_desc">Tanpa Shizuku terpisah, tanpa Root, tanpa PC! Ketuk untuk Pairing.</string>
+    <string name="selected_os">OS Terpilih</string>
+    <string name="partitions_used">Jumlah Partisi Digunakan</string>
+    <string name="partitions_count">%1$d Partisi</string>
+    <string name="part_desc_1">system_gsi saja (tanpa userdata terpisah)</string>
+    <string name="part_desc_2">system_gsi (EROFS/EXT4) + userdata_gsi (permanen)</string>
+    <string name="part_desc_3">system_gsi + product_gsi + userdata_gsi</string>
+    <string name="userdata_size">Ukuran Partisi Userdata</string>
+    <string name="sticky_mode">Sticky Mode</string>
+    <string name="sticky_mode_desc">Tetap boot ke DSU walau HP di-restart</string>
+    <string name="btn_start_dsu">INSTAL OS KE DSU</string>
+    <string name="btn_connect_and_start">HUBUNGKAN WIRELESS ADB &amp; INSTAL</string>
+    <string name="btn_processing">Menyiapkan %1$d%%…</string>
+    <string name="btn_installing_dsu">SEDANG MENGINSTAL DI LATAR BELAKANG…</string>
+    <string name="btn_reboot_dsu_now">REBOOT KE OS DSU SEKARANG</string>
+    <string name="status_installing_title">Sedang Menginstal OS ke Partisi DSU…</string>
+    <string name="status_installing_desc">Masukkan PIN jika diminta, lalu tarik panel notifikasi dari atas layar untuk melihat progress. Jangan tekan Instal lagi.</string>
+    <string name="status_dsu_ready_title">OS DSU Siap Dijalankan!</string>
+    <string name="status_dsu_ready_desc">Instalasi selesai 100%. Tekan tombol hijau di bawah (atau Restart di notifikasi) untuk langsung boot ke OS DSU.</string>
+    <string name="btn_copy_adb">Salin Perintah ADB Lengkap</string>
+    <string name="select_os_first">Pilih atau muat file ZIP OS terlebih dahulu di tab OS Vault.</string>
+
+    <string name="active_dsu_status">Status Slot DSU Aktif</string>
+    <string name="active_privilege">Privilege aktif: %1$s</string>
+    <string name="btn_pair_wireless">PAIR / CONNECT WIRELESS ADB BUILT-IN</string>
+    <string name="btn_or_shizuku">Atau Izinkan Shizuku</string>
+    <string name="btn_enter_dsu">ENTER DSU OS (ENABLE &amp; REBOOT)</string>
+    <string name="btn_wipe_dsu">WIPE / HAPUS SLOT DSU AKTIF</string>
+
+    <string name="dialog_wireless_title">Wireless Debugging Built-in</string>
+    <string name="dialog_wireless_desc">Cara termudah (seperti Shizuku): klik tombol di bawah → buka Wireless Debugging → Pasangkan dengan kode → balas kode 6-digit langsung di NOTIFIKASI tanpa menutup layarnya!</string>
+    <string name="btn_pair_notif">Pairing via Notifikasi (Otomatis)</string>
+    <string name="btn_autoconnect">Auto-Connect (Sudah Pernah Pair)</string>
+    <string name="btn_close">Tutup</string>
+
+    <string name="credit_version">Versi 2.1.0 • Rilis Global</string>
+    <string name="dialog_delete_title">Uninstall DSU &amp; Hapus Semua Data?</string>
+    <string name="dialog_delete_desc">Tindakan ini akan meng-uninstall %1$s dan menghapus permanen seluruh data di dalam partisi DSU-nya. Konfirmasi PIN / Sidik Jari diperlukan untuk melindungi data penting Anda.</string>
+    <string name="dialog_delete_confirm">Verifikasi PIN &amp; Hapus</string>
+    <string name="auth_delete_title">Konfirmasi Keamanan</string>
+    <string name="auth_delete_desc">Verifikasi PIN atau Sidik Jari untuk meng-uninstall %1$s dan menghapus data DSU.</string>
+    <string name="badge_installed">Siap</string>
+    <string name="dialog_reboot_title">Restart ke OS DSU?</string>
+    <string name="dialog_reboot_desc">HP akan restart masuk ke %1$s. Pastikan data penting atau chat WhatsApp Anda sudah aman. (Untuk kembali ke Host OS cukup restart HP lagi.)</string>
+    <string name="btn_reboot_confirm">Restart Sekarang</string>
+    <string name="btn_slot_start">Start</string>
+    <string name="wireless_screen_title">Pengaturan Wireless Debug</string>
+    <string name="wireless_connected_desc">Terhubung &amp; siap menginstal, menjalankan, atau menghapus OS DSU.</string>
+    <string name="wireless_disconnected_desc">Belum terhubung. Ketuk tombol di bawah untuk Pairing 1x via Notifikasi (tanpa PC, tanpa Root, tanpa Shizuku).</string>
+    <string name="wireless_manual_title">Pairing / Connect Manual (Opsional)</string>
+    <string name="btn_pair_now">Pair Sekarang</string>
+    <string name="btn_connect_port">Hubungkan Port</string>
+    <string name="credit_made_by">Dibuat oleh</string>
+    <string name="credit_desc">Multi-OS Dynamic System Updates Loader untuk Android GSI, Linux ARM64 Native, dan Custom OS dengan proteksi Auto-Fallback.</string>
+    <string name="btn_visit_web">Kunjungi digipandai.com</string>
+    <string name="credit_oss_title">Teknologi Open-Source</string>
+
+    <string name="notif_searching_title">Mencari Layanan Pairing…</string>
+    <string name="notif_searching_text">Buka Wireless Debugging → Pasangkan dengan kode (jangan tutup layarnya)</string>
+    <string name="notif_port_found_title">Port Pairing Terdeteksi (%1$d)!</string>
+    <string name="notif_port_found_text">Ketuk \'Masukkan Kode Pairing\' di bawah tanpa menutup Opsi Pengembang.</string>
+    <string name="notif_enter_code">Masukkan Kode Pairing</string>
+    <string name="notif_code_hint">Masukkan 6-digit kode pairing</string>
+    <string name="notif_cancel">Batal</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bottom OS Layer (Violet) -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M54,79 L26,65 L32,62 L54,73 L76,62 L82,65 Z" />
+    <!-- Middle OS Layer (Indigo-Cyan) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,68 L26,54 L32,51 L54,62 L76,51 L82,54 Z" />
+    <!-- Top OS Layer (Electric Cyan Diamond) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,29 L82,43 L54,57 L26,43 Z" />
+    <!-- Inner Boot Play Triangle -->
+    <path
+        android:fillColor="#0B0F1A"
+        android:pathData="M50,37 L63,43 L50,49 Z" />
+</vector>
