@@ -283,7 +283,7 @@ fun DsuMultiLoaderApp() {
                     border = BorderStroke(1.dp, CardBorder)
                 ) {
                     Text(
-                        "v2.1.1",
+                        "v2.1.2",
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
                         fontSize = 11.sp,
                         fontFamily = FontFamily.Monospace,
@@ -346,6 +346,11 @@ fun DsuMultiLoaderApp() {
                         }
                     },
                     onDelete = { slot ->
+                        if (privMode == PrivilegeMode.ADB_ONLY) {
+                            Toast.makeText(context, context.getString(R.string.toast_connect_before_delete), Toast.LENGTH_LONG).show()
+                            selectedTab = 2
+                            return@VaultScreen
+                        }
                         val isInstalled = (slot.id == installedSlotId) || (slots.size == 1 && gsiStatus.lowercase().contains("installed"))
                         if (isInstalled) {
                             pendingDeleteSlot = slot
@@ -1035,7 +1040,12 @@ private fun VaultScreen(
                                 Text(stringResource(R.string.btn_slot_start), fontSize = 12.sp, fontWeight = FontWeight.ExtraBold)
                             }
                             IconButton(onClick = { onDelete(slot) }, modifier = Modifier.size(34.dp)) {
-                                Icon(Icons.Rounded.DeleteOutline, contentDescription = "Hapus", tint = Color(0xFFEF4444), modifier = Modifier.size(20.dp))
+                                Icon(
+                                    Icons.Rounded.DeleteOutline,
+                                    contentDescription = "Hapus",
+                                    tint = if (privMode != PrivilegeMode.ADB_ONLY) Color(0xFFEF4444) else TextMuted.copy(alpha = 0.4f),
+                                    modifier = Modifier.size(20.dp)
+                                )
                             }
                         }
                     }

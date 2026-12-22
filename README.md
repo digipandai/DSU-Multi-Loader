@@ -1,6 +1,6 @@
 # DSU Multi Loader
 
-[![Release](https://img.shields.io/badge/Version-2.1.1-00E5FF?style=for-the-badge)](https://github.com/digipandai/DSU-Multi-Loader/releases)
+[![Release](https://img.shields.io/badge/Version-2.1.2-00E5FF?style=for-the-badge)](https://github.com/digipandai/DSU-Multi-Loader/releases)
 [![Android](https://img.shields.io/badge/Android-11%2B%20(API%2030%2B)-22C55E?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/topic/dsu)
 [![License](https://img.shields.io/badge/License-Apache%202.0-7C4DFF?style=for-the-badge)](LICENSE)
 
